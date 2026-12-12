@@ -31,15 +31,15 @@ export default function ZonesPage() {
 
       <Hero
         title="Zones d'intervention en Suisse romande"
-        subtitle="Nous intervenons dans tous les cantons francophones de Suisse : Fribourg, Vaud, Genève, Neuchâtel, Valais, Jura et la partie francophone du canton de Berne."
+        subtitle="Fribourg, Vaud, Genève, Neuchâtel, Valais, Jura et la partie francophone du canton de Berne. Le siège est à Fribourg."
       />
 
       <Section background="white">
         <div className="max-w-prose">
           <p className="font-body text-body-lg text-markaj-primary/90">
-            Markaj Renting SA couvre l&apos;ensemble de la Suisse romande. Nos équipes se déplacent
-            dans les sept cantons francophones pour des projets de plâtrerie, peinture, isolation,
-            faux-plafonds, rénovation et façades, quels que soient la taille et le type de chantier.
+            Le siège est à Fribourg. Les équipes se déplacent dans les cantons de Fribourg, Vaud,
+            Genève, Neuchâtel, Valais, Jura et dans le Jura bernois. Lots : plâtrerie, peinture,
+            isolation, faux-plafonds, rénovation et façades.
           </p>
         </div>
       </Section>
@@ -96,8 +96,8 @@ export default function ZonesPage() {
       <Section background="white">
         <SectionHeading
           subtitle="Services"
-          title="Quels services sont disponibles dans votre zone ?"
-          intro="Quelle que soit votre localisation dans notre périmètre, l'ensemble de nos expertises est disponible."
+          title="Mêmes prestations dans chaque canton"
+          intro="Plâtrerie, peinture, faux-plafonds, isolation, rénovation, façades, crépi, lissage et panneaux Schichtex."
         />
         <div className="flex flex-wrap gap-x-4 gap-y-1 font-body text-body">
           <Link href="/services/platrerie" className="inline-flex min-h-11 items-center text-markaj-primary hover:underline">Plâtrerie</Link>
@@ -115,7 +115,7 @@ export default function ZonesPage() {
 
       <CtaBanner
         title="Un projet dans votre région ?"
-        description="Contactez-nous pour vérifier notre disponibilité dans votre commune et obtenir un devis personnalisé."
+        description="Indiquez la commune du chantier. Réponse sous 5 jours ouvrés. Devis après visite."
       />
     </>
   );

@@ -14,7 +14,7 @@ import Link from "next/link";
 export const metadata = createPageMetadata({
   title: "Plâtrerie, peinture, isolation, façades",
   description:
-    "Six métiers du second œuvre à Fribourg et en Suisse romande : plâtrerie, peinture, faux-plafonds, isolation, rénovation, façades. Un seul interlocuteur.",
+    "Plâtrerie, peinture, faux-plafonds, isolation, rénovation, façades, crépi, lissage et panneaux Schichtex. Siège à Fribourg.",
   path: "/services",
 });
 
@@ -27,8 +27,8 @@ export default function ServicesPage() {
       </div>
 
       <Hero
-        title="Nos services de finition et rénovation de bâtiment"
-        subtitle="Plâtrerie, peinture, faux-plafonds, isolation, rénovation et façades — un interlocuteur unique pour des finitions conformes aux normes suisses, en neuf comme en rénovation."
+        title="Plâtrerie, peinture, plafonds, isolation et façades"
+        subtitle="Préparation des supports, lissage, peinture intérieure et façades, pose de faux-plafonds. Siège à Fribourg. Devis après visite."
         primaryCta={{ label: "Devis gratuit", href: "/contact#formulaire" }}
         secondaryCta={{ label: "Voir nos réalisations", href: "/realisations" }}
       />
@@ -37,16 +37,14 @@ export default function ServicesPage() {
       <Section background="sand">
         <div className="mb-10 max-w-prose">
           <p className="font-body text-body-lg text-markaj-primary">
-            De la pose de cloisons BA13 à la rénovation complète d&apos;un bâtiment, nous accompagnons
-            particuliers, régies, architectes et entreprises en Suisse romande. Chaque prestation est
-            réalisée avec des matériaux professionnels, un contrôle qualité rigoureux et le respect
-            des délais convenus.
+            Cloisons BA13, préparation des supports, peinture intérieure et façades, faux-plafonds,
+            isolation et rénovation. Devis gratuit après visite. Réponse sous 5 jours ouvrés.
           </p>
         </div>
         <SectionHeading
-          subtitle="Expertises"
-          title="Nos domaines d'intervention"
-          intro="Choisissez un service pour le détail technique, ou demandez directement un devis ciblé."
+          subtitle="Pages"
+          title="Chaque métier a sa page"
+          intro="Le texte court ci-dessous résume le lot. Le détail technique est sur la page du métier."
         />
         <div className="grid gap-5 md:grid-cols-2 md:gap-6">
           {services.map((service) => (

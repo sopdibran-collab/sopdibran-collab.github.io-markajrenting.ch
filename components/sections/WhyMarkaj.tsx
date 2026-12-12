@@ -9,20 +9,20 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 /** Checklist — faits Markaj existants. */
 const reasons = [
   {
-    title: "Entreprise suisse locale, responsable et à taille humaine",
-    description: "Créée en 2018 à Fribourg, active en Suisse romande — un interlocuteur unique du devis à la réception.",
+    title: "Fribourg, depuis 2018",
+    description: "20 collaborateurs. Route de Schiffenen 40, 1700 Fribourg.",
   },
   {
-    title: "Équipes qualifiées, soucieuses du détail et de la qualité",
-    description: "20 collaborateurs formés aux techniques actuelles de plâtrerie, peinture et isolation.",
+    title: "Lots posés",
+    description: "Plâtrerie, peinture intérieure et façades, faux-plafonds, isolation, rénovation.",
   },
   {
-    title: "Matériaux durables et respectueux des normes en vigueur",
-    description: "Travaux selon les normes SIA, finitions Q3/Q4 et contrôle avant réception.",
+    title: "Niveau écrit au devis",
+    description: "Q2, Q3 ou Q4, selon la peinture et la lumière de la pièce.",
   },
   {
-    title: "Devis clairs, respect des délais et suivi personnalisé",
-    description: "Planning annoncé, communication régulière et devis gratuit sous 5 jours ouvrés.",
+    title: "Devis",
+    description: "Gratuit. Réponse sous 5 jours ouvrés.",
   },
 ];
 
@@ -33,9 +33,9 @@ export function WhyMarkaj() {
         <div>
           <AnimateIn>
             <SectionHeading
-              subtitle="Pourquoi Markaj"
-              title="Le sérieux et la qualité au service de votre chantier"
-              intro="Expérience familiale, savoir-faire artisanal et organisation de chantier pour des projets exigeants — du logement individuel au bâtiment commercial."
+              subtitle="Entreprise"
+              title="Markaj Renting SA à Fribourg"
+              intro="Société créée en 2018. Les chantiers avec lieu et année sont sur la page Réalisations."
               className="mb-8"
             />
           </AnimateIn>
@@ -80,7 +80,7 @@ export function WhyMarkaj() {
               className="object-cover"
             />
             <figcaption className="absolute bottom-0 left-0 right-0 bg-markaj-primary px-4 py-3 font-body text-body-sm text-markaj-white">
-              Sur chantier — ossatures, joints BA13 et peinture réseaux
+              Sur chantier : ossatures, joints BA13 et peinture des réseaux
             </figcaption>
           </figure>
         </AnimateIn>

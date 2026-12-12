@@ -19,16 +19,16 @@ export const metadata = createPageMetadata({
 });
 
 const timeline = [
-  { year: "2018", text: "Création de l'entreprise familiale à Fribourg, spécialisée en plâtrerie et peinture." },
-  { year: "Croissance", text: "Développement des effectifs et élargissement des services : isolation, faux-plafonds, rénovation." },
-  { year: "Aujourd'hui", text: "20 collaborateurs, basés à Fribourg. Plâtrerie, peinture, faux-plafonds, isolation, rénovation et façades, en Suisse romande." },
+  { year: "2018", text: "Création à Fribourg. Plâtrerie et peinture." },
+  { year: "Lots", text: "Isolation, faux-plafonds, rénovation et façades s'ajoutent à la plâtrerie et à la peinture." },
+  { year: "Aujourd'hui", text: "20 collaborateurs, Route de Schiffenen 40, 1700 Fribourg. Chantiers en Suisse romande." },
 ];
 
 const values = [
-  { title: "Qualité", description: "Finitions soignées, matériaux professionnels et contrôle systématique en fin de chantier." },
-  { title: "Sérieux", description: "Devis clairs, respect des délais et communication transparente tout au long du projet." },
-  { title: "Proximité", description: "Une entreprise familiale ancrée à Fribourg, proche de ses clients et de ses collaborateurs." },
-  { title: "Conformité", description: "Respect des normes SIA, des cahiers des charges et des réglementations suisses en vigueur." },
+  { title: "Réception", description: "Avant de quitter le chantier : planéité, joints, raccords, propreté." },
+  { title: "Devis", description: "Gratuit. Réponse sous 5 jours ouvrés." },
+  { title: "Siège", description: "Route de Schiffenen 40, 1700 Fribourg. Lundi au vendredi, 7h–17h." },
+  { title: "Finition", description: "Le niveau Q2, Q3 ou Q4 est celui du devis ou du cahier des charges." },
 ];
 
 export default function AboutPage() {
@@ -40,7 +40,7 @@ export default function AboutPage() {
       </div>
 
       <Hero
-        title="Une entreprise familiale au service du bel ouvrage"
+        title="Entreprise de plâtrerie et peinture à Fribourg"
         subtitle="Markaj Renting SA, créée en 2018 à Fribourg, compte 20 collaborateurs. Plâtrerie, peinture, faux-plafonds, isolation, rénovation et façades en Suisse romande."
       />
 
@@ -50,15 +50,14 @@ export default function AboutPage() {
             Qui est Markaj Renting SA ?
           </h2>
           <p className="mt-4 font-body text-body-lg text-markaj-primary">
-            Markaj Renting SA est une entreprise familiale basée à Fribourg, spécialisée dans les
-            travaux de plâtrerie, peinture, faux-plafonds, isolation, rénovation intérieure et façades.
-            Depuis 2018, nous accompagnons particuliers, régies immobilières, architectes
-            et entreprises en Suisse romande.
+            Markaj Renting SA est une entreprise familiale basée à Fribourg. Elle pose la plâtrerie,
+            la peinture, les faux-plafonds, l&apos;isolation, la rénovation intérieure et les façades.
+            Depuis 2018, les chantiers concernent des particuliers, des régies, des architectes
+            et des entreprises en Suisse romande.
           </p>
           <p className="mt-4 font-body text-body-lg text-markaj-primary">
-            Notre force : un savoir-faire artisanal transmis au sein de la famille, une équipe stable
-            de professionnels qualifiés et un engagement constant envers la qualité des finitions et
-            le respect des normes suisses.
+            L&apos;équipe compte des plâtriers, des peintres, des chefs d&apos;équipe et des apprentis.
+            Arbis Mueller en est le responsable commercial.
           </p>
         </div>
       </Section>
@@ -78,14 +77,12 @@ export default function AboutPage() {
       <Section background="white">
         <SectionHeading
           subtitle="Équipe"
-          title="20 collaborateurs qualifiés"
-          intro="Plâtriers, peintres, chefs d'équipe et apprentis : une équipe complète pour mener vos chantiers de A à Z."
+          title="20 collaborateurs"
+          intro="Plâtriers, peintres, chefs d'équipe et apprentis."
         />
         <p className="max-w-prose font-body text-body-lg text-markaj-primary">
-          Nos collaborateurs maîtrisent les techniques actuelles de plâtrerie (BA13, finitions Q3/Q4),
-          de peinture (intérieure et extérieure), d&apos;isolation thermique et acoustique, ainsi que
-          la pose de faux-plafonds. La formation continue et le respect des normes SIA sont au cœur
-          de notre démarche qualité.
+          Les chantiers couvrent les cloisons BA13 et les finitions Q3 ou Q4, la peinture intérieure
+          et les façades, les doublages isolants et la pose de faux-plafonds.
         </p>
         <figure className="mt-10 max-w-xl">
           <div className="overflow-hidden border border-markaj-primary/15">
@@ -99,13 +96,13 @@ export default function AboutPage() {
             />
           </div>
           <figcaption className="mt-3 font-body text-caption uppercase tracking-[0.14em] text-markaj-primary">
-            Arbis Mueller, responsable commercial, avec nos collaborateurs — préparation de chantier
+            Arbis Mueller, responsable commercial, avec des collaborateurs, préparation de chantier
           </figcaption>
         </figure>
       </Section>
 
       <Section background="surface">
-        <SectionHeading subtitle="Valeurs" title="Ce qui nous guide au quotidien" />
+        <SectionHeading subtitle="Repères" title="Ce qui figure au devis" />
         <div className="grid gap-8 md:grid-cols-2">
           {values.map((value) => (
             <div key={value.title}>

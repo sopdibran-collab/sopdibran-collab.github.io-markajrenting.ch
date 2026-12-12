@@ -17,9 +17,9 @@ export function ExpertisesGrid() {
     <>
       <Section background="white" className="!pb-2 !pt-8 sm:!pb-4 sm:!pt-12 md:!pt-16">
         <SectionHeading
-          subtitle="Nos expertises"
+          subtitle="Métiers"
           title="Plâtrerie, peinture et finition de bâtiment"
-          intro="Des savoir-faire complets pour des réalisations durables et soignées — illustrés par de vrais chantiers, avec un seul interlocuteur qualifié."
+          intro="Les photos viennent de chantiers Markaj. Le détail de chaque métier est sur sa page."
           className="mb-0 sm:mb-2"
         />
       </Section>

@@ -44,7 +44,7 @@ export default function ContactPage({ searchParams }: ContactPageProps) {
 
       <Hero
         title="Demande de devis"
-        subtitle="Décrivez votre projet de second œuvre : plâtrerie, peinture, faux-plafonds, isolation, rénovation ou façades. Devis gratuit, sans engagement — réponse sous 5 jours ouvrés."
+        subtitle="Plâtrerie, peinture, faux-plafonds, isolation, rénovation ou façades. Devis gratuit. Réponse sous 5 jours ouvrés."
         analyticsLocation="contact"
       >
         <div className="mt-8 sm:mt-10 md:hidden">
@@ -79,7 +79,7 @@ export default function ContactPage({ searchParams }: ContactPageProps) {
             <SectionHeading
               subtitle="Formulaire"
               title="Parlez-nous de votre chantier"
-              intro="Indiquez le type de travaux et la localisation : nous préparons une réponse concrète et, si besoin, une visite sur site."
+              intro="Indiquez le type de travaux et la commune. Réponse sous 5 jours ouvrés. Visite si le devis en a besoin."
             />
             <ContactForm defaultService={defaultService} formToken={formToken} />
           </div>

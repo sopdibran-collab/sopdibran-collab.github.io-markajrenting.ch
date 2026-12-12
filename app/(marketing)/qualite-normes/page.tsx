@@ -10,37 +10,36 @@ import { buildBreadcrumbSchema } from "@/lib/seo/json-ld";
 import { createPageMetadata } from "@/lib/seo/metadata";
 
 export const metadata = createPageMetadata({
-  title: "Normes SIA, SIA 181 et Minergie",
+  title: "Finitions Q1 à Q4, acoustique, isolation",
   description:
-    "Comment nous appliquons les normes SIA, l'acoustique SIA 181, les exigences d'isolation et Minergie, la sécurité et le contrôle qualité sur chantier.",
+    "Niveaux Q1 à Q4 (SIA 242) selon le devis, acoustique SIA 181 si le dossier la prévoit, isolant posé selon le bureau d'études. Siège à Fribourg.",
   path: "/qualite-normes",
 });
 
 const normes = [
   {
-    title: "Normes SIA — finitions",
+    title: "Finitions Q1 à Q4",
     description:
-      "Nos travaux de plâtrerie, peinture et finition respectent les normes de la Société suisse des ingénieurs et des architectes (SIA), notamment en matière de finitions (Q1 à Q4), d'étanchéité à l'air et de préparation des supports.",
+      "Les joints et enduits de plâtrerie suivent le niveau Q1, Q2, Q3 ou Q4 écrit au devis. Ces niveaux sont ceux de la norme SIA 242.",
   },
   {
-    title: "SIA 181 — acoustique",
+    title: "SIA 181, si le dossier la prévoit",
     description:
-      "Lorsque le dossier le prévoit, nos cloisons, doublages et faux-plafonds s'inscrivent dans le cadre de la norme SIA 181 (protection contre le bruit dans le bâtiment) : détails de désolidarisation, joints et mise en œuvre soignée. Le dimensionnement reste du ressort du planificateur / acousticien.",
+      "Cloisons, doublages et faux-plafonds : désolidarisation et joints quand le dossier acoustique les demande. Le calcul reste au planificateur ou à l'acousticien. La norme citée est la SIA 181, protection contre le bruit dans le bâtiment.",
   },
   {
-    title: "Isolation thermique & Minergie",
+    title: "Isolation",
     description:
-      "L'isolation est dimensionnée selon les exigences énergétiques du projet (MoPEC / MuKEn, CECB, Minergie). Nous veillons à la continuité de l'enveloppe thermique et à la pose correcte des pare-vapeur.",
+      "L'épaisseur d'isolant suit le dossier (MoPEC, CECB ou Minergie). La pose comprend la continuité de l'isolant et le pare-vapeur quand le détail le prévoit.",
   },
   {
     title: "Sécurité sur chantier",
-    description:
-      "Nos équipes appliquent les règles de sécurité en vigueur : protections collectives, EPI, signalisation et propreté du chantier. La sécurité de nos collaborateurs et des occupants est une priorité.",
+    description: "Protections collectives, équipements individuels, signalisation, chantier tenu propre.",
   },
   {
-    title: "Contrôle qualité",
+    title: "Contrôle avant réception",
     description:
-      "Chaque chantier fait l'objet d'un contrôle en cours et en fin de travaux : vérification des finitions, des raccords, de la planéité et de la conformité au cahier des charges avant réception.",
+      "En cours de travaux et à la fin : finitions, raccords, planéité, comparaison avec le cahier des charges.",
   },
 ];
 
@@ -53,17 +52,16 @@ export default function QualiteNormesPage() {
       </div>
 
       <Hero
-        title="Qualité et normes suisses au cœur de chaque chantier"
-        subtitle="Markaj Renting SA s'engage à respecter les normes SIA, les exigences d'isolation et les standards de sécurité suisses sur l'ensemble de ses interventions."
+        title="Finitions, acoustique et contrôle de chantier"
+        subtitle="Le niveau de plâtrerie est celui du devis (Q1 à Q4, norme SIA 242). L'acoustique SIA 181 et l'épaisseur d'isolant ne sont posées que si le dossier les prévoit."
       />
 
       <Section background="white">
         <div className="max-w-prose">
           <p className="font-body text-body-lg text-markaj-primary">
-            En Suisse, la qualité des travaux de construction est encadrée par des normes strictes.
-            Chez Markaj Renting SA, la conformité n&apos;est pas une option : c&apos;est une exigence
-            intégrée à chaque étape de nos chantiers, de la préparation des supports à la réception
-            finale.
+            Le niveau de finition des plaques de plâtre se choisit selon la peinture et la lumière
+            de la pièce. Il est écrit au devis. Le calcul acoustique et l&apos;épaisseur d&apos;isolant
+            viennent du dossier du projet, pas d&apos;un barème interne.
           </p>
         </div>
       </Section>
@@ -83,7 +81,7 @@ export default function QualiteNormesPage() {
       <Section background="white">
         <SectionHeading
           subtitle="Gestion de chantier"
-          title="Comment assurons-nous la conformité ?"
+          title="Ce qui est vérifié sur le chantier"
         />
         <ul className="max-w-prose space-y-4">
           <li className="flex items-start gap-3 font-body text-body text-markaj-primary">
@@ -92,11 +90,11 @@ export default function QualiteNormesPage() {
           </li>
           <li className="flex items-start gap-3 font-body text-body text-markaj-primary">
             <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-markaj-primary" />
-            Matériaux certifiés et conformes aux fiches techniques fabricant
+            Matériaux nommés au devis, posés selon la fiche technique du fabricant
           </li>
           <li className="flex items-start gap-3 font-body text-body text-markaj-primary">
             <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-markaj-primary" />
-            Suivi de chantier par un chef d&apos;équipe expérimenté
+            Suivi par un chef d&apos;équipe
           </li>
           <li className="flex items-start gap-3 font-body text-body text-markaj-primary">
             <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-markaj-primary" />
@@ -109,7 +107,7 @@ export default function QualiteNormesPage() {
         <SectionHeading
           subtitle="Guides"
           title="Pour aller plus loin"
-          intro="Articles techniques pour clarifier les choix de matériaux et d’acoustique avec vos maîtres d’ouvrage."
+          intro="Deux guides sur l'isolation, et la page destinée aux architectes et aux régies."
         />
         <ul className="max-w-prose space-y-3 font-body text-body text-markaj-primary">
           <li>

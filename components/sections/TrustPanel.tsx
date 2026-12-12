@@ -13,19 +13,19 @@ export function TrustPanel() {
   return (
     <aside className="space-y-8">
       <div className="border border-markaj-primary/15 bg-markaj-surface p-6 sm:p-8">
-        <p className="marque-cote mb-3">Engagement</p>
+        <p className="marque-cote mb-3">Devis</p>
         <ul className="space-y-3">
           <li className="font-body text-body-sm text-markaj-primary">
-            Devis gratuit et sans engagement
+            Gratuit, établi après visite si le chiffrage en a besoin
           </li>
           <li className="font-body text-body-sm text-markaj-primary">
             Réponse sous 5 jours ouvrés
           </li>
           <li className="font-body text-body-sm text-markaj-primary">
-            Intervention en Suisse romande depuis Fribourg
+            Siège à Fribourg, chantiers en Suisse romande
           </li>
           <li className="font-body text-body-sm text-markaj-primary">
-            Travaux conformes aux normes SIA
+            Niveau Q2, Q3 ou Q4 écrit au devis
           </li>
         </ul>
       </div>

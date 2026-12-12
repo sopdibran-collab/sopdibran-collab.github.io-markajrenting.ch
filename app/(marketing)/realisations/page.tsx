@@ -27,7 +27,7 @@ export default function RealisationsPage() {
 
       <Hero
         title="Nos réalisations"
-        subtitle="Chantiers menés par Markaj Renting SA : plateaux de bureaux (ossatures → livraison), circulations tertiaires, surélévation d'immeuble et intérieurs bancaires."
+        subtitle="Quatre chantiers publiés : plateaux OMS à Genève (2024), circulations tertiaires (2024), rue de Lausanne 119 (2022-2023), Credit Suisse rue du Rhône (2016-2017)."
         primaryCta={{ label: "Devis gratuit", href: "/contact#formulaire" }}
         secondaryCta={{ label: "Nos services", href: "/services" }}
         image={{
@@ -40,8 +40,8 @@ export default function RealisationsPage() {
         <AnimateIn>
           <SectionHeading
             subtitle="Portfolio"
-            title="Des chantiers concrets, des résultats visibles"
-            intro="Photos de nos chantiers en Suisse romande."
+            title="Chantiers avec lieu, année et photos"
+            intro="Le crédit photo est sous chaque fiche. Certaines images de projets livrés viennent d'une source externe."
           />
         </AnimateIn>
         <div className="grid gap-8 md:grid-cols-2 md:gap-10">

@@ -64,7 +64,7 @@ export const zones: Zone[] = [
       "Vous cherchez un plâtrier ou un peintre à Fribourg ? Markaj Renting SA est basée Route de Schiffenen et intervient dans tout le canton pour la plâtrerie, la peinture, l'isolation et la rénovation.",
     contexteLocal: [
       "Le bâti fribourgeois mélange immeubles historiques en vieille ville, logements des années 1960–80 à rénover et constructions neuves Minergie en périphérie (Marly, Villars-sur-Glâne, Givisiez). Nos équipes maîtrisent les reprises de plâtre ancien comme les cloisons BA13 en neuf.",
-      "En Gruyère (Bulle, Châtel-St-Denis) et en Glâne (Romont), nous traitons aussi des façades exposées et des rénovations d'appartements pour régies et particuliers. Un seul interlocuteur pour plâtrerie, peinture et isolation.",
+      "En Gruyère (Bulle, Châtel-St-Denis) et en Glâne (Romont) : façades exposées et rénovations d'appartements, pour régies et particuliers. Plâtrerie, peinture et isolation sur le même devis.",
     ],
     faqLocal: [
       {
@@ -92,7 +92,7 @@ export const zones: Zone[] = [
     h1: "Plâtrerie et peinture à Lausanne et dans le canton de Vaud",
     locative: "dans le canton de Vaud",
     canton: "VD",
-    description: "Nous intervenons à Lausanne, dans l'Ouest lausannois, sur La Côte, dans le Lavaux, sur la Riviera et dans le Nord vaudois pour la plâtrerie, la peinture, l'isolation intérieure et les faux-plafonds.",
+    description: "Ouest lausannois, La Côte, Lavaux, Riviera et Nord vaudois. Déplacement depuis Fribourg.",
     villes: [
       "Lausanne",
       "Renens",
@@ -107,7 +107,7 @@ export const zones: Zone[] = [
     metaTitle: "Plâtrerie-peinture Lausanne et Vaud",
     metaDescription:
       "Plâtrerie, peinture, isolation et faux-plafonds à Lausanne, Morges, Nyon, Vevey, Montreux et Yverdon. Entreprise basée à Fribourg. Devis gratuit.",
-    intro: "Un appartement à rafraîchir à Lausanne, des bureaux à réaménager à Morges ou à Nyon ? Nous intervenons à Lausanne, Morges, Nyon, Vevey, Montreux et Yverdon-les-Bains pour la plâtrerie, la peinture, l'isolation intérieure et les faux-plafonds.",
+    intro: "Lausanne, Morges, Nyon, Vevey, Montreux et Yverdon-les-Bains. Plâtrerie, peinture, isolation intérieure et faux-plafonds. Le siège est à Fribourg.",
     contexteLocal: [
       "Avant de poncer, percer ou démolir une cloison, le droit fédéral (OTConst) impose de vérifier la présence d'amiante. Si les travaux demandent un permis et que le bâtiment date d'avant 1991, le canton de Vaud exige en plus qu'un diagnostic amiante soit joint à la demande. Nous l'intégrons au planning dès votre demande de devis, pour éviter un arrêt de chantier.",
       "Pour un appartement loué ou des bureaux occupés, nous organisons les travaux pièce par pièce, avec protection des sols et des parties communes, en lien avec la régie, l'architecte ou le propriétaire."
@@ -149,15 +149,15 @@ export const zones: Zone[] = [
     h1: "Plâtrerie (gypserie) et peinture à Genève",
     locative: "à Genève",
     canton: "GE",
-    description: "Nous intervenons en ville de Genève et dans les communes du canton pour la gypserie, la peinture, les faux-plafonds et l'aménagement de bureaux, en logement comme en tertiaire.",
+    description: "Ville de Genève et communes du canton : gypserie, peinture, faux-plafonds, aménagement de bureaux.",
     hubTeaser:
-      "Nous intervenons à Genève et dans les communes du canton. Gypserie, peinture, faux-plafonds et aménagement de bureaux. Le détail est sur la page Genève.",
+      "Genève et communes du canton. Gypserie, peinture, faux-plafonds, bureaux. Chantiers publiés : OMS et rue de Lausanne 119.",
     villes: ["Genève", "Carouge", "Lancy", "Vernier", "Meyrin"],
     chantiers: ["Peinture intérieure", "Plâtrerie technique", "Aménagement de bureaux", "Rénovation d'immeubles"],
     metaTitle: "Gypserie-peinture à Genève",
     metaDescription:
       "Plâtrerie (gypserie), peinture et faux-plafonds à Genève. Chantiers publiés : plateaux de bureaux OMS, immeuble rue de Lausanne 119. Devis gratuit.",
-    intro: "Des bureaux à réaménager ou un appartement à repeindre à Genève ? Nous intervenons à Genève, Carouge, Lancy, Vernier et Meyrin pour la gypserie, la peinture intérieure, les faux-plafonds et l'aménagement de bureaux.",
+    intro: "Genève, Carouge, Lancy, Vernier et Meyrin. Gypserie, peinture intérieure, faux-plafonds et aménagement de bureaux. Chantiers publiés à Genève : plateaux OMS (2024) et rue de Lausanne 119 (2022-2023).",
     contexteLocal: [
       "Le droit fédéral (OTConst) impose de vérifier la présence d'amiante avant les travaux. À Genève, tout bâtiment construit avant 1991 doit faire l'objet d'un diagnostic par un bureau spécialisé et, si le chantier est soumis à autorisation, avant le dépôt de la requête, accompagné du formulaire G01. Nous en tenons compte dans le planning.",
       "En appartement PPE, en bureaux au centre-ville ou en zone aéroportuaire, nous organisons les travaux en site occupé, avec protection des parties communes et coordination avec la régie, l'architecte ou l'entreprise générale."
@@ -199,7 +199,7 @@ export const zones: Zone[] = [
     h1: "Plâtrerie et peinture à Neuchâtel",
     locative: "à Neuchâtel",
     canton: "NE",
-    description: "Nous intervenons sur le Littoral, au Val-de-Ruz, au Val-de-Travers et dans les Montagnes neuchâteloises pour la plâtrerie, la peinture, l'isolation intérieure et la rénovation.",
+    description: "Littoral, Val-de-Ruz, Val-de-Travers et Montagnes neuchâteloises.",
     villes: [
       "Neuchâtel",
       "La Chaux-de-Fonds",
@@ -212,7 +212,7 @@ export const zones: Zone[] = [
     metaTitle: "Plâtrerie-peinture à Neuchâtel",
     metaDescription:
       "Plâtrerie, peinture, isolation et façades à Neuchâtel, La Chaux-de-Fonds, Le Locle et Val-de-Ruz. Entreprise basée à Fribourg. Devis gratuit après visite.",
-    intro: "Des cloisons à refaire à Neuchâtel, une isolation à revoir à La Chaux-de-Fonds ? Nous intervenons à Neuchâtel, La Chaux-de-Fonds, Le Locle, au Val-de-Ruz et sur le Littoral pour la plâtrerie, la peinture, l'isolation intérieure et la rénovation.",
+    intro: "Neuchâtel, La Chaux-de-Fonds, Le Locle, Val-de-Ruz et Littoral. Plâtrerie, peinture, isolation intérieure, rénovation.",
     contexteLocal: [
       "À Neuchâtel, le seuil est plus tardif qu'ailleurs : pour une transformation importante ou une démolition soumise à permis, un diagnostic des polluants est exigé pour les immeubles construits avant 1994. Il porte sur l'amiante, les PCB et les peintures au plomb. Avant tous travaux, le droit fédéral (OTConst) impose déjà de vérifier la présence d'amiante.",
       "Entre le Littoral et les Montagnes, l'altitude et le climat changent d'une commune à l'autre. Nous choisissons les doublages isolants, les enduits et les peintures en fonction de l'exposition et de l'usage des locaux."
@@ -254,13 +254,13 @@ export const zones: Zone[] = [
     h1: "Plâtrerie (gypserie) et peinture en Valais",
     locative: "en Valais",
     canton: "VS",
-    description: "Nous intervenons dans le Valais romand, en plaine comme en station, pour la gypserie, la peinture, le crépi, l'isolation intérieure et les faux-plafonds.",
+    description: "Valais romand, plaine et stations : gypserie, peinture, crépi, isolation intérieure, faux-plafonds.",
     villes: ["Sion", "Sierre", "Martigny", "Monthey", "Verbier", "Crans-Montana"],
-    chantiers: ["Rénovation de chalets et appartements", "Crépi et façades", "Peinture décorative", "Faux-plafonds"],
+    chantiers: ["Rénovation de chalets et appartements", "Crépi et façades", "Peinture intérieure", "Faux-plafonds"],
     metaTitle: "Gypserie-peinture en Valais",
     metaDescription:
       "Plâtrerie, peinture, isolation et façades en Valais : Sion, Sierre, Martigny, Monthey, Verbier, Crans-Montana. Entreprise basée à Fribourg. Devis gratuit.",
-    intro: "Un chalet à rénover à Verbier, un appartement à repeindre à Sion ? Nous intervenons à Sion, Sierre, Martigny et Monthey, ainsi qu'à Verbier et Crans-Montana, pour la gypserie, la peinture, le crépi et la rénovation intérieure.",
+    intro: "Sion, Sierre, Martigny, Monthey, Verbier et Crans-Montana. Gypserie, peinture, crépi, rénovation intérieure. En station, les dates se fixent selon l'accès.",
     contexteLocal: [
       "Avant tous travaux, le droit fédéral (OTConst) impose de vérifier la présence d'amiante. En Valais, la notice du Service de l'environnement précise que, pour une transformation ou une démolition, un diagnostic des polluants du bâti (amiante, PCB, plomb, HAP) est requis pour les bâtiments construits avant 1991.",
       "En station, l'accès, la saison et l'occupation des chalets et des appartements dictent le planning. Nous en discutons avec vous avant de fixer les dates du chantier."
@@ -302,7 +302,7 @@ export const zones: Zone[] = [
     h1: "Plâtrerie et peinture dans le Jura",
     locative: "dans le Jura",
     canton: "JU",
-    description: "Nous intervenons à Delémont, en Ajoie, aux Franches-Montagnes, à Moutier et dans le Jura bernois (Saint-Imier, Tramelan, La Neuveville) pour la plâtrerie, la peinture, l'isolation intérieure et la rénovation.",
+    description: "Delémont, Ajoie, Franches-Montagnes, Moutier, et Jura bernois (Saint-Imier, Tramelan, La Neuveville).",
     villes: [
       "Delémont",
       "Porrentruy",
@@ -316,7 +316,7 @@ export const zones: Zone[] = [
     metaTitle: "Plâtrerie-peinture dans le Jura",
     metaDescription:
       "Plâtrerie, peinture, isolation et façades à Delémont, Porrentruy et aux Franches-Montagnes. Entreprise basée à Fribourg. Devis gratuit après visite.",
-    intro: "Vous cherchez un plâtrier ou un peintre dans le Jura ? Nous intervenons à Delémont, Porrentruy, Saignelégier et Moutier, ainsi que dans le Jura bernois à Saint-Imier, Tramelan et La Neuveville, pour la plâtrerie, la peinture, l'isolation intérieure et la rénovation.",
+    intro: "Delémont, Porrentruy, Saignelégier, Moutier. Jura bernois : Saint-Imier, Tramelan, La Neuveville. Plâtrerie, peinture, isolation, rénovation.",
     contexteLocal: [
       "Moutier fait partie du canton du Jura depuis le 1er janvier 2026 ; Saint-Imier, Tramelan et La Neuveville restent soumis aux règles bernoises.",
       "Partout en Suisse, le droit fédéral (OTConst) impose de vérifier la présence d'amiante avant les travaux. Dans le canton du Jura, un rapport de diagnostic des polluants (amiante, PCB, peintures au plomb) accompagne la demande de permis pour transformer ou déconstruire un bâtiment d'avant 1990. Dans le Jura bernois, la notice cantonale bernoise fixe les cas concernés. Nous intégrons ce diagnostic au planning dès votre demande de devis.",

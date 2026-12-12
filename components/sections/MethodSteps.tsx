@@ -6,22 +6,22 @@ const steps = [
   {
     title: "Prise de contact",
     description:
-      "Vous nous décrivez votre projet par téléphone ou via le formulaire. Nous vous répondons sous 5 jours ouvrés.",
+      "Téléphone 079 430 18 13, e-mail info@markajrenting.ch, ou le formulaire. Réponse sous 5 jours ouvrés.",
   },
   {
     title: "Visite et devis",
     description:
-      "Nous visitons le chantier si besoin, relevons les contraintes et établissons un devis gratuit, détaillé et sans engagement.",
+      "Visite quand le chiffrage en a besoin. Devis gratuit, par postes.",
   },
   {
     title: "Exécution",
     description:
-      "Planning convenu, équipe dédiée, coordination des lots de second œuvre concernés par le chantier.",
+      "Le planning est celui accepté au devis. Les lots posés sont ceux qui y figurent : plâtrerie, peinture, faux-plafonds, isolation, façades.",
   },
   {
     title: "Réception",
     description:
-      "Contrôle qualité, nettoyage du chantier et réception avec vous. Garanties légales suisses appliquées.",
+      "Contrôle des finitions, nettoyage, réception. La durée de garantie est écrite au devis.",
   },
 ];
 
@@ -32,7 +32,7 @@ export function MethodSteps() {
         <SectionHeading
           subtitle="Notre méthode"
           title="De la demande de devis à la réception du chantier"
-          intro="Un processus clair pour les particuliers comme pour les professionnels : transparence, délais annoncés et un interlocuteur unique."
+          intro="Contact, visite, travaux, réception."
         />
       </AnimateIn>
       <ol className="grid list-none gap-8 sm:grid-cols-2 lg:grid-cols-4">

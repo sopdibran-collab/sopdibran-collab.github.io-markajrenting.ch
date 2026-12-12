@@ -68,7 +68,7 @@ export function AvisGoogle() {
     <Section background="white" className="!py-8 sm:!py-12 md:!py-16">
       <AnimateIn>
         <SectionHeading
-          subtitle="Ils nous font confiance"
+          subtitle="Note publique"
           title="Avis Google"
           intro={`${ratingLabel} sur Google — ${googleRating.reviewCount} avis sur nos chantiers de plâtrerie, peinture et rénovation.`}
         />

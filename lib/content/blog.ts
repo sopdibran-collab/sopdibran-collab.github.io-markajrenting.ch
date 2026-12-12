@@ -21,7 +21,7 @@ export const blogPosts: BlogPost[] = [
     updated: "2026-10-08",
     title: "Isolation thermique ou phonique : que choisir ?",
     excerpt:
-      "Froid près des murs ou voisins bruyants ? Thermique et phonique ne se traitent pas pareil. Guide pratique pour choisir la bonne solution en Suisse.",
+      "Froid près des murs ou voisins bruyants : ce ne sont pas les mêmes travaux. Repères pour un devis en Suisse romande.",
     date: "2026-08-13",
     readTime: "8 min",
     category: "Guide",
@@ -63,7 +63,7 @@ export const blogPosts: BlogPost[] = [
         items: [
           "Priorité : principe masse–ressort–masse (cloison ou doublage désolidarisé), masse des plaques, remplissage absorbant, joints périphériques soignés.",
           "Une simple plaque BA13 collée au mur sans désolidarisation apporte souvent peu de gain acoustique.",
-          "Objectif : viser le niveau d’exigence SIA 181 adapté à l’usage (minimum vs accru), pas seulement « un isolant épais ».",
+          "Le niveau SIA 181, minimum ou accru, se choisit selon l'usage du local. L'épaisseur d'isolant ne le garantit pas à elle seule.",
         ],
       },
       {
@@ -72,7 +72,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Les bruits d’impact se traitent idéalement à la source (sol de l’étage émetteur : sous-couche, chape). Un faux-plafond sur suspentes antivibratiles peut atténuer, mais avec perte de hauteur et un gain souvent plus limité qu’un traitement du sol. En PPE, la coordination entre lots (sol / plafond) est décisive.",
+        text: "Les bruits de pas se traitent d'abord au sol de l'étage d'où ils viennent : sous-couche, chape. Un faux-plafond sur suspentes antivibratiles peut atténuer le bruit, avec une perte de hauteur. Le gain reste en général plus faible qu'un traitement du sol. En PPE, le lot sol et le lot plafond doivent être coordonnés.",
       },
       {
         type: "h2",
@@ -80,19 +80,19 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "C’est le cas le plus fréquent en rénovation romande. La bonne pratique consiste à séparer clairement les objectifs dans le devis : performance thermique (U, enveloppe) et performance acoustique (détail constructif SIA 181). Certains systèmes (laine minérale dense + ossature désolidarisée + plaques adaptées) contribuent aux deux, mais le dimensionnement et la pose restent spécifiques à chaque critère.",
+        text: "C'est le cas le plus fréquent en rénovation romande. Le devis sépare deux lignes : la performance thermique (valeur U, enveloppe) et la performance acoustique (détail SIA 181). Une laine minérale dense sur ossature désolidarisée peut servir aux deux. L'épaisseur et la pose ne sont pas les mêmes pour les deux critères.",
       },
       {
         type: "h2",
-        text: "Ce que Markaj Renting SA fait concrètement",
+        text: "Ce que l'entreprise pose",
       },
       {
         type: "p",
-        text: "Nous posons les doublages, cloisons et faux-plafonds en coordination avec la plâtrerie et la peinture, pour une finition prête à peindre (niveaux Q3/Q4 selon le cahier des charges). Pour un projet soumis à exigences Minergie ou SIA 181 élevées, nous travaillons avec le planificateur / acousticien désigné : notre rôle est l’exécution soignée des détails qui font la différence (raccords, joints, continuité).",
+        text: "Nous posons les doublages, les cloisons et les faux-plafonds, puis la peinture si elle est au devis. Le niveau Q3 ou Q4 est celui du cahier des charges. Pour un dossier Minergie ou SIA 181, le calcul reste au planificateur ou à l'acousticien. Nous posons les raccords, les joints et la continuité d'isolant prévus.",
       },
       {
         type: "p",
-        text: "Sources de référence utiles : norme SIA 181 ; informations cantonales sur l’isolation acoustique (ex. État de Vaud) ; bases isolation thermique cantonales ; standards Minergie pour la rénovation d’enveloppe. Contactez-nous pour une visite à Fribourg ou en Suisse romande : nous clarifions d’abord le problème (froid, bruit aérien, impact), puis la solution adaptée.",
+        text: "Sources : norme SIA 181 ; pages cantonales sur l'isolation acoustique (par exemple l'État de Vaud) ; bases thermiques cantonales ; standards Minergie pour la rénovation d'enveloppe. Pour un devis : visite à Fribourg ou en Suisse romande, après avoir distingué froid, bruit aérien et bruits de pas.",
       },
     ],
   },
@@ -108,11 +108,11 @@ export const blogPosts: BlogPost[] = [
     content: [
       {
         type: "p",
-        text: "En résumé : on choisit un isolant pour une paroi et un usage, pas pour une marque. Les guides énergie suisses rappellent que la performance se juge surtout via lambda (λ), épaisseur et valeur U de l’élément — mais aussi humidité, feu, acoustique et confort d’été.",
+        text: "En résumé : on choisit un isolant pour une paroi et un usage, pas pour une marque. Les guides énergie suisses jugent la performance par le lambda (λ), l'épaisseur et la valeur U, et tiennent compte de l'humidité, du feu, de l'acoustique et du confort d'été.",
       },
       {
         type: "h2",
-        text: "Les critères qui comptent vraiment",
+        text: "Ce qui change le choix",
       },
       {
         type: "ul",
@@ -195,7 +195,7 @@ export const blogPosts: BlogPost[] = [
     content: [
       {
         type: "p",
-        text: "Lors d'un projet de plâtrerie, le niveau de finition détermine la qualité de surface obtenue avant l'application de la peinture ou du revêtement mural. En Suisse, les finitions sont classées selon les normes SIA, de Q1 à Q4.",
+        text: "Le niveau de finition des plaques de plâtre se choisit avant la peinture. En Suisse, les niveaux Q1 à Q4 sont décrits dans la norme SIA 242.",
       },
       {
         type: "p",
@@ -203,15 +203,15 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "La finition Q4 est un niveau haut de gamme. La surface est parfaitement lisse, sans marque de joint visible, même sous un éclairage rasant. Elle est recommandée pour les peintures satinées, laquées, les murs design et les espaces commerciaux premium.",
+        text: "En Q4, toute la surface reçoit un enduit de plus de 1 mm. C'est le niveau prévu pour des peintures jusqu'à brillance moyenne. Les effets de la lumière rasante sont réduits. Ils ne disparaissent pas. La description figure dans la norme SIA 242:2012, annexe B (informative).",
       },
       {
         type: "p",
-        text: "Le choix dépend de votre budget, du type de peinture prévu et de l'usage de la pièce. Pour un salon ou une chambre avec peinture mate, la Q3 est généralement suffisante. Pour un bureau, un commerce ou un intérieur design, la Q4 justifie son surcoût.",
+        text: "Le niveau se choisit selon la peinture et la lumière de la pièce. Une peinture mate en salon ou en chambre se contente en général d'une Q3. Une peinture plus brillante, ou une pièce très éclairée en lumière rasante, demande souvent une Q4. Le surcoût se chiffre au devis, après la visite.",
       },
       {
         type: "p",
-        text: "Chez Markaj Renting SA, nous vous conseillons le niveau de finition adapté à chaque pièce lors de l'établissement du devis. N'hésitez pas à nous contacter pour une visite et une recommandation personnalisée.",
+        text: "Markaj Renting SA écrit le niveau retenu sur le devis. La visite sert à voir la lumière de la pièce et l'état du support.",
       },
     ],
   },
@@ -243,7 +243,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "La perte de surface habitable est limitée (environ 10 à 15 cm par mur). Markaj Renting SA réalise ces doublages isolants intérieurs en coordination avec la plâtrerie et la peinture, pour une finition complète et soignée.",
+        text: "La perte de surface se compte souvent autour de 10 à 15 cm par mur, selon l'ossature et l'isolant. Markaj Renting SA pose le doublage, puis les plaques. La peinture suit si elle est au devis.",
       },
     ],
   },

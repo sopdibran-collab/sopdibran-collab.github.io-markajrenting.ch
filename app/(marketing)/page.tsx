@@ -26,7 +26,7 @@ export default function HomePage() {
       <Hero
         eyebrow="Fribourg · Suisse romande"
         title="Plâtrerie, peinture et rénovation à Fribourg"
-        subtitle="Créée en 2018 à Fribourg, 20 collaborateurs. Travaux soignés en neuf et rénovation en Suisse romande — devis gratuit sous 5 jours."
+        subtitle="Créée en 2018 à Fribourg, 20 collaborateurs. Plâtrerie, peinture, faux-plafonds et façades en Suisse romande. Devis gratuit sous 5 jours ouvrés."
         primaryCta={{ label: "Devis gratuit", href: "/contact#formulaire" }}
         secondaryCta={{
           label: `Appeler ${siteConfig.contact.phoneDisplay}`,
@@ -34,7 +34,7 @@ export default function HomePage() {
         }}
         image={{
           src: "/realisations/plateau-tertiaire-livraison.webp",
-          alt: "Rénovation de plateau de bureaux à l'OMS Genève — plafonds peints et plâtrerie Markaj Renting SA",
+          alt: "Rénovation de plateau de bureaux à l'OMS Genève : plafonds peints et plâtrerie Markaj Renting SA",
         }}
       />
       <ProofStrip />

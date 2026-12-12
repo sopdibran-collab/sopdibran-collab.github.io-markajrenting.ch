@@ -11,7 +11,7 @@ import Link from "next/link";
 export const metadata = createPageMetadata({
   title: "Blog et guides",
   description:
-    "Guides et conseils sur la plâtrerie, la peinture, l'isolation et la rénovation en Suisse romande. Articles par les experts Markaj Renting.",
+    "Guides sur l'isolation thermique et phonique, le choix d'isolant, les finitions Q3 ou Q4 et le doublage intérieur.",
   path: "/blog",
 });
 
@@ -24,8 +24,8 @@ export default function BlogPage() {
       </div>
 
       <Hero
-        title="Guides et conseils pour vos travaux"
-        subtitle="Articles pratiques sur la plâtrerie, la peinture, l'isolation et la rénovation, rédigés par les experts de Markaj Renting SA."
+        title="Guides techniques"
+        subtitle="Isolation thermique et phonique, choix d'isolant, finitions Q3 ou Q4, doublage intérieur."
       />
 
       <div>

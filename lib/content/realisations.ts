@@ -42,7 +42,7 @@ export const realisations: Realisation[] = [
     description:
       "Travaux de second œuvre dans le bâtiment de l'Organisation mondiale de la santé (OMS) à Genève : cloisonnement et doublage en plaques de plâtre sur structure métallique, joints prêts à peindre et mise en peinture des plafonds techniques. Nos équipes suivent le plateau de la pose des ossatures jusqu'à la livraison des surfaces.",
     result:
-      "Surfaces livrées prêtes à peindre sur un chantier institutionnel à Genève, planning tenu, un seul interlocuteur du cloisonnement à la peinture.",
+      "Plafonds peints, joints Q3, ossatures métalliques. Chantier OMS à Genève, 2024.",
     images: [
       {
         src: "/realisations/plateau-tertiaire-ossatures.webp",
@@ -73,7 +73,7 @@ export const realisations: Realisation[] = [
     serviceSlug: "faux-plafonds",
     materials: "Plafonds fibre de bois, cloisons peintes, éclairage intégré",
     description:
-      "Finition d'une circulation tertiaire : plafond acoustique en fibre de bois, surfaces peintes et intégration des luminaires. Un passage soigné entre zones techniques et espaces livrés.",
+      "Circulation tertiaire : plafond acoustique en fibre de bois, cloisons peintes, luminaires encastrés.",
     result: "Circulation livrée propre, acoustique traitée, prêt pour la réception des espaces adjacents.",
     images: [
       {
@@ -117,9 +117,9 @@ export const realisations: Realisation[] = [
     service: "Aménagement intérieur",
     serviceSlug: "platrerie",
     description:
-      "Aménagement des espaces d'accueil et de réception de la banque : plâtrerie, plafonds et finitions haut de gamme, dans un environnement où le niveau d'exigence ne tolère aucun défaut.",
+      "Hall d'accueil et espace de réception : plâtrerie, plafonds et finitions. Chantier daté 2016-2017.",
     result:
-      "Finitions haut de gamme livrées dans un environnement bancaire à forte exigence de qualité.",
+      "Hall et banque d'accueil livrés, plafonds et cloisons finis.",
     images: [
       {
         src: "/realisations/credit-suisse-rue-du-rhone-hall.webp",

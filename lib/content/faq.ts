@@ -22,12 +22,12 @@ export const generalFaq: FaqItem[] = [
   {
     question: "Êtes-vous assurés ?",
     answer:
-      "Oui. Markaj Renting SA dispose des assurances responsabilité civile et professionnelle requises pour l'exercice de nos activités en Suisse.",
+      "Le nom de l'assureur et les montants de couverture ne sont pas publiés sur ce site. Demandez-les avec le devis.",
   },
   {
     question: "Respectez-vous les normes suisses (SIA) ?",
     answer:
-      "Absolument. Tous nos travaux sont exécutés conformément aux normes SIA en vigueur, aux directives des fabricants et aux exigences des cahiers des charges.",
+      "Quand le devis ou le cahier des charges fixe un niveau, les joints et enduits suivent les niveaux Q1 à Q4 de la norme SIA 242. Si le dossier prévoit une exigence acoustique, elle se réfère à la SIA 181 : le calcul reste au planificateur.",
   },
   {
     question: "Proposez-vous une garantie sur les travaux ?",
@@ -37,11 +37,11 @@ export const generalFaq: FaqItem[] = [
   {
     question: "Pouvez-vous coordonner plusieurs corps de métier ?",
     answer:
-      "Oui. Nous travaillons régulièrement en coordination avec électriciens, plombiers et chauffagistes. Pour les rénovations complètes, nous pouvons assurer la coordination de notre lot de travaux.",
+      "Nous posons notre lot (plâtrerie, peinture, plafonds, isolation) et nous calons le planning avec l'électricien, le sanitaire et le chauffage quand ils sont déjà mandatés. Nous ne remplaçons pas une entreprise générale.",
   },
   {
     question: "Quels matériaux utilisez-vous ?",
     answer:
-      "Nous utilisons des matériaux professionnels de marques reconnues (Knauf, Sika, Isover, etc.), adaptés à chaque chantier. Des alternatives écologiques peuvent être proposées sur demande.",
+      "Selon le chantier : plaques et enduits Knauf, produits Sika, isolants Isover. Une autre marque est posée si le devis ou le cahier des charges la nomme.",
   },
 ];

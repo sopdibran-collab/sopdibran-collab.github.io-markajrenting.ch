@@ -189,7 +189,7 @@ export function ServicePageContent({ service }: ServicePageContentProps) {
             <p className="font-body text-body-lg text-markaj-primary">
               {service.offeringsIntro ??
                 (service.slug === "renovation"
-                  ? "Un interlocuteur pour tout le second œuvre — chaque métier détaillé sur sa page dédiée."
+                  ? "Plâtrerie, peinture, isolation et faux-plafonds. Le détail de chaque métier est sur sa page."
                   : `Détail de nos prestations ${deLabel}, pour particuliers, régies et architectes.`)}
             </p>
           </AnimateIn>

@@ -35,7 +35,7 @@ yarn-error.log*
 .cursor/
 .cursorrules
 cursor.json
-AGENTS.md
+# AGENTS.md est versionné : il porte la règle éditoriale du site.
 
 # Brand Book / vault dumps (if ever present at repo root)
 Brand-Book*

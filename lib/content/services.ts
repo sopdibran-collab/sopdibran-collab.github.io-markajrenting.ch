@@ -77,15 +77,15 @@ export const services: Service[] = [
     shortTitle: "Plâtrerie",
     definiteArticle: "la",
     metaDescription:
-      "Plâtrier-plaquiste à Fribourg : cloisons BA13, doublages, finitions Q3/Q4 et reprises de plâtre en rénovation. Devis gratuit — 079 430 18 13.",
+      "Plâtrier-plaquiste à Fribourg : cloisons BA13, doublages, finitions Q3/Q4 et reprises de plâtre en rénovation. Devis gratuit. 079 430 18 13.",
     intro:
-      "Basés à Fribourg, nous réalisons vos travaux de plâtrerie en Suisse romande : cloisons, doublages, habillages et finitions conformes aux normes suisses.",
-    benefit: "Surfaces planes, joints soignés et finitions Q3/Q4 prêtes à peindre.",
+      "Cloisons BA13, doublages, reprises de plâtre ancien et lissage. Entreprise à Fribourg, chantiers en Suisse romande.",
+    benefit: "Joints Q3 ou Q4, selon le devis.",
     audience: ["Particuliers", "Architectes", "Entreprises", "Régies"],
     projectTypes: ["Neuf", "Rénovation", "Cloisons & doublages"],
     homeLinkLabel: "Plâtrier à Fribourg",
     definition:
-      "La plâtrerie regroupe l'ensemble des travaux de pose de plaques de plâtre (BA13), de montage de cloisons, de doublages muraux et de préparation des supports avant peinture. C'est la base d'une finition intérieure de qualité.",
+      "La plâtrerie couvre la pose de plaques de plâtre (BA13), le montage de cloisons, les doublages et la préparation des supports avant peinture.",
     offerings: [
       {
         title: "Cloisons en plaques de plâtre",
@@ -105,7 +105,7 @@ export const services: Service[] = [
       {
         title: "Reprises de plâtre",
         description:
-          "Reprises et restauration de plâtre en rénovation : fissures, dégâts, raccordements soignés avant peinture. Idéal appartements, immeubles et locaux.",
+          "Reprises de plâtre en rénovation : fissures, raccords, surfaces à repeindre. Appartements et immeubles.",
       },
       {
         title: "Lissage des murs et plafonds",
@@ -175,7 +175,7 @@ export const services: Service[] = [
         title: "Plâtrerie pour architectes et entreprises générales",
         paragraphs: [
           [
-            "Pour un architecte ou une entreprise générale, le lot plâtrerie suit le cahier des charges : niveau Q3 ou Q4, détails d'isolation, planning. Markaj Renting SA intervient comme interlocuteur du lot de finition.",
+            "Pour un architecte ou une entreprise générale, le lot plâtrerie suit le cahier des charges : niveau Q3 ou Q4, isolation si elle est au dossier, planning du chantier.",
           ],
           [
             "Ce cadre est décrit sur la page ",
@@ -273,10 +273,10 @@ export const services: Service[] = [
     shortTitle: "Peinture",
     definiteArticle: "la",
     metaDescription:
-      "Peintre en bâtiment à Fribourg : murs, plafonds, boiseries et façades, avec préparation des supports. Neuf et rénovation. Devis gratuit — 079 430 18 13.",
+      "Peintre en bâtiment à Fribourg : murs, plafonds, boiseries et façades, avec préparation des supports. Neuf et rénovation. Devis gratuit. 079 430 18 13.",
     intro:
-      "Basés à Fribourg, nous assurons la peinture intérieure et extérieure en Suisse romande : préparation des supports, produits adaptés et finition durable.",
-    benefit: "Finitions durables, supports correctement préparés, rendu uniforme.",
+      "Peinture intérieure et peinture de façade. Le support est lessivé, poncé et rebouché avant la première couche.",
+    benefit: "Lessivage, ponçage, rebouchage et primaire, puis peinture des murs, plafonds et boiseries.",
     audience: ["Particuliers", "Régies", "Architectes", "Entreprises"],
     projectTypes: ["Intérieur", "Extérieur", "Neuf & rénovation"],
     definition:
@@ -285,27 +285,27 @@ export const services: Service[] = [
       {
         title: "Peinture de surfaces intérieures",
         description:
-          "Peinture intérieure pour murs et plafonds : préparation soignée, finitions mates ou satinées, chantiers neuf et rénovation. Entreprise familiale à Fribourg, pour particuliers, régies et architectes.",
+          "Murs, plafonds et boiseries. Peinture mate ou satinée, en neuf et en rénovation.",
       },
       {
         title: "Peinture de surfaces extérieures",
         description:
-          "Peinture extérieure adaptée au climat suisse : façades protégées, supports préparés, rendu durable.",
+          "Peinture de façade sur crépi, support minéral ou bois. Le produit, siloxane ou silicate, suit le support en place.",
       },
       {
         title: "Finitions murs et plafonds",
         description:
-          "Finitions soignées murs et plafonds, prêtes à peindre ou peintes selon le cahier des charges. Finitions Q3/Q4 en plâtrerie, rendu uniforme en peinture. Devis sous 5 jours.",
+          "Le niveau Q3 ou Q4 se décide avant peinture, selon la lumière de la pièce.",
       },
       {
         title: "Préparation des supports",
         description:
-          "Lessivage, ponçage, rebouchage et primaire avant peinture. Supports correctement préparés pour une finition durable, en intérieur comme en extérieur.",
+          "Lessivage, ponçage, rebouchage, primaire. Intérieur et façade.",
       },
       {
         title: "Rénovation intérieure",
         description:
-          "Rénovation intérieure second œuvre : plâtrerie, peinture, isolation et faux-plafonds avec un seul interlocuteur. Appartements, bureaux et commerces — neuf partiel ou reprise. Devis après visite.",
+          "Plâtrerie, peinture, isolation et faux-plafonds sur le même devis, après visite. Appartements, bureaux, commerces.",
         href: "/services/renovation",
         linkLabel: "Rénovation intérieure",
       },
@@ -387,7 +387,7 @@ export const services: Service[] = [
       { step: "04", title: "Contrôle qualité", description: "Vérification de l'uniformité, des raccords et de la propreté du chantier avant réception." },
     ],
     materials: [
-      "Peintures acryliques écologiques (faible COV)",
+      "Peintures acryliques à faible teneur en solvants (faible COV)",
       "Peintures façade siloxane et silicate",
       "Lasures et vernis pour boiseries",
       "Primaires d'accrochage et enduits de rebouchage",
@@ -427,7 +427,7 @@ export const services: Service[] = [
       {
         question: "Peignez-vous les façades ?",
         answer:
-          "Oui, nous réalisons la peinture de façades avec des produits adaptés au support (minéral, crépi, bois) et aux conditions climatiques suisses.",
+          "Oui. Sur crépi, support minéral ou bois. Le produit suit le support et l'exposition : siloxane ou silicate.",
       },
     ],
   },
@@ -441,8 +441,8 @@ export const services: Service[] = [
     metaDescription:
       "Faux-plafonds à Fribourg : plafonds acoustiques, plaques de plâtre, fibre de bois, spots et ventilation intégrés. Bureaux et logements. Devis gratuit.",
     intro:
-      "Basés à Fribourg, nous concevons et posons des faux-plafonds en Suisse romande : acoustique, esthétique et intégration des réseaux.",
-    benefit: "Plafonds techniques et esthétiques, acoustique et réseaux intégrés.",
+      "Plafonds suspendus en plaques de plâtre, dalles acoustiques ou fibre de bois. Découpes pour spots et ventilation si le plan les prévoit.",
+    benefit: "Plaques, dalles acoustiques ou fibre de bois.",
     audience: ["Architectes", "Entreprises", "Bureaux"],
     projectTypes: ["Tertiaire", "Commerces", "Logements"],
     definition:
@@ -456,7 +456,7 @@ export const services: Service[] = [
       {
         title: "Pose de faux-plafonds",
         description:
-          "Faux-plafonds techniques et esthétiques : plaques, dalles démontables, intégration réseaux. Tertiaire, commerces et logements.",
+          "Plaques de plâtre ou dalles démontables. Découpes pour les réseaux. Bureaux, commerces, logements.",
       },
       {
         title: "Plafonds acoustiques",
@@ -466,7 +466,7 @@ export const services: Service[] = [
       {
         title: "Intégration éclairage / réseaux",
         description:
-          "Faux-plafonds avec intégration éclairage, CVC et réseaux : accès technique, planning tenu, finition propre. Pour architectes et entreprises en Suisse romande.",
+          "Découpes pour spots, bouches de ventilation et trappes. Le plan d'exécution fixe les emplacements.",
       },
     ],
     guides: [
@@ -530,10 +530,10 @@ export const services: Service[] = [
     shortTitle: "Isolation",
     definiteArticle: "l'",
     metaDescription:
-      "Isolation intérieure à Fribourg : doublage thermique des murs, isolation phonique des cloisons et plafonds. Solutions pour logements, bureaux et locaux professionnels. Devis sur demande.",
+      "Isolation intérieure à Fribourg : doublages thermiques, cloisons et plafonds phoniques. Logements, bureaux, locaux. Devis sur demande.",
     intro:
       "À Fribourg et en Suisse romande, nous réalisons des travaux d’isolation intérieure thermique et phonique : doublages de murs, cloisons et plafonds. Le système est défini selon la paroi, l’usage du local et les contraintes du bâtiment.",
-    benefit: "Confort thermique et acoustique, conformité aux exigences suisses.",
+    benefit: "Doublage posé du côté de la pièce. L'épaisseur vient du dossier.",
     audience: ["Particuliers", "Promoteurs", "Architectes"],
     projectTypes: ["Doublages isolants", "Ponts thermiques", "Minergie"],
     definition:
@@ -542,12 +542,12 @@ export const services: Service[] = [
       {
         title: "Isolation thermique",
         description:
-          "Isolation thermique par doublages isolants intérieurs et traitement des ponts thermiques, selon les exigences suisses et les projets Minergie. Confort et économies d'énergie.",
+          "Doublage isolant intérieur sur les murs froids. L'épaisseur et le traitement des ponts thermiques viennent du dossier.",
       },
       {
         title: "Isolation phonique",
         description:
-          "Isolation phonique pour cloisons, doublages et plafonds : moins de bruit entre pièces ou voisins. Solutions adaptées logements, bureaux et commerces.",
+          "Cloisons, doublages et plafonds : ossature désolidarisée, isolant souple, joints. Logements et bureaux.",
       },
       {
         title: "Isolation périphérique : définition",
@@ -559,7 +559,7 @@ export const services: Service[] = [
       {
         title: "Doublages isolants",
         description:
-          "Doublages isolants intérieurs : plaque + isolant pour murs froids ou bruyants. Finition prête à peindre, normes suisses.",
+          "Plaque et isolant sur un mur froid ou bruyant. Finition prête à peindre.",
       },
     ],
     offeringsIntro:
@@ -583,7 +583,7 @@ export const services: Service[] = [
             " décrit les cas courants. Les exigences d'isolation et Minergie sont reprises sur la page ",
             {
               href: "/qualite-normes",
-              label: "normes SIA, SIA 181 et Minergie",
+              label: "finitions, acoustique et isolation",
             },
             ".",
           ],
@@ -609,7 +609,7 @@ export const services: Service[] = [
             " sépare les deux problèmes. La norme SIA 181 fixe les exigences de protection contre le bruit. Nous les résumons sur la page ",
             {
               href: "/qualite-normes",
-              label: "normes SIA, SIA 181 et Minergie",
+              label: "finitions, acoustique et isolation",
             },
             ". Le siège et les communes du canton sont sur la page ",
             {
@@ -666,16 +666,16 @@ export const services: Service[] = [
       { href: "/blog/isolation-thermique-vs-phonique", label: "Isolation thermique ou phonique" },
       { href: "/blog/choisir-isolant-selon-paroi", label: "Laine minérale, fibre de bois ou XPS" },
       { href: "/blog/isolation-peripherique-avantages", label: "Doublage isolant intérieur" },
-      { href: "/qualite-normes", label: "Normes SIA, SIA 181 et Minergie" },
+      { href: "/qualite-normes", label: "Finitions, acoustique et isolation" },
       { href: "/zones/fribourg", label: "Plâtrerie et peinture à Fribourg" },
     ],
     ctaDescription:
       "Décrivez votre problème (froid, bruit, rénovation) : devis gratuit après visite, réponse sous 5 jours ouvrés.",
     ctaHref: "/contact?service=isolation",
     process: [
-      { step: "01", title: "Analyse énergétique", description: "Évaluation des parois, identification des ponts thermiques et définition de l'épaisseur d'isolant nécessaire." },
-      { step: "02", title: "Choix des matériaux", description: "Sélection de l'isolant adapté (thermique, acoustique, pare-vapeur) selon la construction et les normes Minergie." },
-      { step: "03", title: "Mise en œuvre", description: "Pose de l'isolant dans l'ossature, pose du pare-vapeur si requis, habillage BA13 ou finition adaptée." },
+      { step: "01", title: "Relevé", description: "Parois et ponts thermiques visibles. L'épaisseur d'isolant est celle du dossier ou du bureau d'études." },
+      { step: "02", title: "Matériaux", description: "Isolant prévu au dossier, thermique ou acoustique, avec pare-vapeur si le détail le demande." },
+      { step: "03", title: "Pose", description: "Isolant dans l'ossature, pare-vapeur si le détail le prévoit, habillage en plaques de plâtre." },
       { step: "04", title: "Contrôle", description: "Vérification de la continuité de l'isolation, de l'étanchéité à l'air et de la conformité au cahier des charges." },
     ],
     materials: [
@@ -719,7 +719,7 @@ export const services: Service[] = [
       {
         question: "Travaillez-vous avec les normes Minergie ?",
         answer:
-          "Oui. Nous respectons les exigences des normes suisses d'isolation thermique et collaborons avec les bureaux d'études pour les projets certifiés.",
+          "Si le dossier est Minergie, nous posons le système et les épaisseurs indiqués par le bureau d'études. La certification n'est pas délivrée par l'entreprise de pose.",
       },
     ],
   },
@@ -731,14 +731,14 @@ export const services: Service[] = [
     shortTitle: "Rénovation",
     definiteArticle: "la",
     metaDescription:
-      "Rénovation intérieure à Fribourg : plâtrerie, peinture, isolation et faux-plafonds, un seul interlocuteur. Appartements, bureaux, commerces. Devis gratuit.",
+      "Rénovation intérieure à Fribourg : plâtrerie, peinture, isolation et faux-plafonds. Appartements, bureaux, commerces. Devis gratuit.",
     intro:
-      "Rénovation intérieure second œuvre : plâtrerie, peinture, isolation et faux-plafonds avec un seul interlocuteur. Appartements, bureaux et commerces — neuf partiel ou reprise. Devis après visite.",
-    benefit: "Un seul interlocuteur pour plâtrerie, peinture, isolation et plafonds.",
+      "Reprise d'un appartement, de bureaux ou d'un commerce : plâtrerie, peinture, isolation et faux-plafonds. Devis après visite, détaillé par postes.",
+    benefit: "Plusieurs lots sur un même devis, après visite : plâtrerie, peinture, isolation, plafonds.",
     audience: ["Particuliers", "Régies", "Architectes", "Entreprises"],
     projectTypes: ["Appartements", "Bureaux", "Commerces"],
     definition:
-      "La rénovation intérieure regroupe l'ensemble des travaux de transformation d'espaces existants : démolition sélective, reprise des supports, redistribution des volumes et finitions complètes. Entreprise familiale basée à Fribourg, pour particuliers et architectes en Suisse romande.",
+      "Finitions d'un local existant : supports, cloisons, isolation, faux-plafonds et peinture. Le devis liste les postes retenus.",
     offeringsNote: [
       "Pour la plâtrerie, tout est détaillé sur la page ",
       { href: "/services/platrerie", label: "travaux de plâtrerie à Fribourg" },
@@ -748,21 +748,21 @@ export const services: Service[] = [
       {
         title: "Peinture",
         description:
-          "Peinture intérieure et extérieure, préparation des supports et finitions durables.",
+          "Murs, plafonds, boiseries, façades. La préparation du support est comprise.",
         href: "/services/peinture",
         linkLabel: "Voir la peinture",
       },
       {
         title: "Isolation",
         description:
-          "Isolation thermique et phonique, doublages isolants et ponts thermiques.",
+          "Doublage intérieur, thermique ou phonique, selon la paroi.",
         href: "/services/isolation",
         linkLabel: "Voir l'isolation",
       },
       {
         title: "Faux-plafonds",
         description:
-          "Faux-plafonds techniques et acoustiques, intégration éclairage et réseaux.",
+          "Plaques, dalles acoustiques ou fibre de bois, avec les découpes de réseaux prévues au plan.",
         href: "/services/faux-plafonds",
         linkLabel: "Voir les faux-plafonds",
       },
@@ -781,9 +781,9 @@ export const services: Service[] = [
       },
     ],
     process: [
-      { step: "01", title: "Diagnostic et devis", description: "Visite du site, compréhension de vos besoins, établissement d'un devis détaillé par postes de travaux." },
+      { step: "01", title: "Diagnostic et devis", description: "Visite, état des supports, devis par postes." },
       { step: "02", title: "Planification", description: "Établissement du planning, coordination avec les autres corps de métier (électricien, chauffagiste, sanitaire)." },
-      { step: "03", title: "Exécution", description: "Travaux réalisés dans l'ordre optimal : démolition, plâtrerie, isolation, faux-plafonds, peinture." },
+      { step: "03", title: "Exécution", description: "Ordre habituel : dépose, plâtrerie, isolation, faux-plafonds, peinture." },
       { step: "04", title: "Réception", description: "Nettoyage du chantier, visite de réception avec le client et traitement des réserves éventuelles." },
     ],
     materials: [
@@ -791,11 +791,11 @@ export const services: Service[] = [
       "Isolants thermiques et acoustiques",
       "Systèmes de faux-plafonds",
       "Matériaux de protection de chantier",
-      "Produits écologiques sur demande",
+      "Marque indiquée au devis (Knauf, Sika, Isover, ou celle du cahier des charges)",
     ],
     faq: [
       { question: "Pouvez-vous rénover un appartement occupé ?", answer: "Oui, en planifiant les travaux pièce par pièce pour limiter les nuisances. Nous protégeons les zones non concernées et maintenons un chantier propre." },
-      { question: "Coordonnez-vous les autres artisans ?", answer: "Nous travaillons régulièrement en coordination avec électriciens, plombiers et chauffagistes. Nous pouvons intégrer leur planning au nôtre." },
+      { question: "Coordonnez-vous les autres artisans ?", answer: "Nous posons notre lot et nous calons le planning avec l'électricien, le sanitaire et le chauffage quand ils sont déjà mandatés. Nous ne remplaçons pas une entreprise générale." },
       { question: "Quel budget pour une rénovation complète ?", answer: "Le coût dépend de la surface, de l'état initial et du niveau de finition. Nous établissons un devis détaillé après visite, sans engagement." },
       {
         question: "Que comprend une rénovation d'appartement ?",
@@ -829,27 +829,27 @@ export const services: Service[] = [
     metaDescription:
       "Entreprise de rénovation de façade à Fribourg : réparation des fissures, crépi, enduits et peinture extérieure. Pour bâtiments neufs et en rénovation. Demandez un devis.",
     intro:
-      "À Fribourg et en Suisse romande, Markaj Renting SA réalise la rénovation de façades : contrôle des supports, réparation des fissures et des enduits, crépi et peinture extérieure. Chaque intervention est définie selon l’état du mur et le système de finition adapté.",
-    benefit: "Façades protégées, crépis et peintures adaptés au climat suisse.",
+      "À Fribourg et en Suisse romande : contrôle du support, réparation des fissures et des enduits, crépi et peinture extérieure. Le système suit l'état du mur.",
+    benefit: "Fissures, zones creuses, puis crépi ou peinture.",
     audience: ["Particuliers", "Régies", "Copropriétés", "Architectes"],
     projectTypes: ["Ravalement", "Crépi", "Peinture extérieure"],
     definition:
-      "Les travaux de façade englobent le ravalement, la réparation de crépis et d'enduits, le traitement des fissures, l'application de peintures de protection et l'amélioration de l'esthétique extérieure du bâtiment.",
+      "Les travaux de façade couvrent le ravalement, la réparation des crépis et des enduits, le traitement des fissures et la peinture de protection.",
     offerings: [
       {
         title: "Ravalement de façade",
         description:
-          "Ravalement de façade : diagnostic, réparation, enduits et finition protectrice. Un interlocuteur pour le crépi et la peinture de façade. Devis gratuit.",
+          "Diagnostic des zones creuses et des fissures, réparation, enduit ou peinture. Devis gratuit après visite.",
       },
       {
         title: "Crépi / enduit",
         description:
-          "Crépi et enduits de façade adaptés au climat suisse : minéral ou organique selon le support. Pose et reprises soignées, en neuf comme en rénovation.",
+          "Crépi minéral ou organique, selon le support déjà en place. Neuf ou reprise.",
       },
       {
         title: "Peinture de façade",
         description:
-          "Peinture de façade pour protéger et valoriser le bâtiment. Préparation du support, choix du système selon l'exposition.",
+          "Peinture de façade après préparation du support. Siloxane ou silicate, selon le crépi en place et l'exposition.",
       },
       {
         title: "Isolation périphérique crépie",
@@ -999,7 +999,7 @@ export const services: Service[] = [
     metaDescription:
       "Isolation périphérique crépie (ITEC) en Suisse romande : panneaux isolants collés et chevillés, armature, crépi de finition, selon la norme SIA 243.",
     intro:
-      "Nous intervenons en Suisse romande pour isoler les façades par l'extérieur : panneaux isolants, couche d'armature et crépi de finition, selon la norme SIA 243.",
+      "Façades isolées par l'extérieur : panneaux collés et chevillés, armature, crépi. Norme SIA 243.",
     benefit: "Une façade isolée et crépie d'un seul tenant, sans perdre de surface habitable.",
     audience: ["Particuliers", "Régies", "Copropriétés", "Architectes"],
     projectTypes: ["Rénovation énergétique", "Neuf", "Façade crépie"],
@@ -1139,7 +1139,7 @@ export const services: Service[] = [
     metaDescription:
       "Crépi intérieur en Suisse romande : crépi ribé, roulé ou taloché sur murs et plafonds, préparation du support, fixatif et peinture.",
     intro:
-      "Nous intervenons en Suisse romande pour poser du crépi intérieur sur murs et plafonds : préparation du support, fixatif, crépi au grain choisi et peinture si besoin.",
+      "Crépi intérieur sur murs et plafonds : préparation, fixatif, grain ribé, taloché ou roulé. Peinture ensuite, si elle est au devis.",
     benefit: "Un mur résistant aux chocs, au grain régulier, qui masque les petits défauts du support.",
     audience: ["Particuliers", "Régies", "Entreprises", "Architectes"],
     projectTypes: ["Logements", "Cages d'escalier", "Locaux commerciaux"],
@@ -1268,7 +1268,7 @@ export const services: Service[] = [
     metaDescription:
       "Lissage de murs et plafonds en Suisse romande : enduit de lissage, ponçage, finition Q3 ou Q4 avant peinture, lissage d'un ancien crépi.",
     intro:
-      "Nous intervenons en Suisse romande pour lisser murs et plafonds : enduit de lissage, ponçage et finition prête à peindre, en neuf comme en rénovation.",
+      "Enduit de lissage et ponçage sur murs et plafonds, en neuf et en rénovation. La surface est prête à peindre.",
     benefit: "Des murs plats et réguliers, prêts pour une peinture mate ou de brillance moyenne.",
     audience: ["Particuliers", "Régies", "Architectes", "Entreprises"],
     projectTypes: ["Rénovation", "Neuf", "Avant peinture"],
@@ -1396,7 +1396,7 @@ export const services: Service[] = [
     metaDescription:
       "Pose de panneaux Schichtex en Suisse romande : panneaux isolants multicouches en laine de bois pour plafonds de caves, garages, halles et dépôts.",
     intro:
-      "Nous intervenons en Suisse romande pour poser des panneaux isolants multicouches type Schichtex sous les plafonds de caves, de garages, de halles et de dépôts.",
+      "Panneaux multicouches type Schichtex sous les plafonds de caves, de garages, de halles et de dépôts.",
     benefit: "Un plafond de sous-sol isolé, qui limite les pertes de chaleur vers le bas, avec une face résistante aux chocs.",
     audience: ["Particuliers", "Régies", "Copropriétés", "Architectes", "Entreprises"],
     projectTypes: ["Caves", "Garages", "Halles et dépôts"],

@@ -4,19 +4,20 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 const audiences = [
   {
     title: "Particuliers",
-    description: "Rénovation d'appartement, peinture, isolation ou façades — devis clair et chantier soigné.",
+    description: "Peinture, lissage, cloisons ou façade. Devis après visite.",
   },
   {
     title: "Régies & gérances",
-    description: "Interventions planifiées, reporting simple et respect des délais pour immeubles et lots locatifs.",
+    description:
+      "Lots locatifs et parties communes. Le planning est calé pour limiter la gêne aux occupants.",
   },
   {
     title: "Architectes",
-    description: "Exécution fidèle au cahier des charges, finitions Q3/Q4 et coordination de second œuvre.",
+    description: "Exécution du cahier des charges. Niveau Q3 ou Q4 indiqué au devis.",
   },
   {
     title: "Entreprises",
-    description: "Plateaux tertiaires, commerces et bâtiments neufs : une équipe stable et un interlocuteur unique.",
+    description: "Bureaux et commerces. Équipe de 20 personnes, siège à Fribourg.",
   },
 ];
 
@@ -25,8 +26,8 @@ export function AudienceStrip() {
     <Section background="sand">
       <SectionHeading
         subtitle="Pour qui"
-        title="Un interlocuteur pour chaque type de projet"
-        intro="Nous adaptons notre organisation aux exigences des particuliers, des professionnels de l'immobilier et des maîtres d'œuvre."
+        title="Particuliers, régies, architectes, entreprises"
+        intro="Le devis liste les postes. Le planning est fixé après la visite."
         className="mb-6 sm:mb-8"
       />
       <ul className="divide-y divide-markaj-primary/15 border-y border-markaj-primary/15">

@@ -10,7 +10,7 @@ import { createPageMetadata } from "@/lib/seo/metadata";
 export const metadata = createPageMetadata({
   title: "FAQ plâtrerie, peinture, isolation",
   description:
-    "Devis, délais, zones, assurances, garanties, normes SIA et matériaux : les réponses aux questions fréquentes sur nos travaux de second œuvre.",
+    "Devis, délais, zones, assurances et finitions Q2 à Q4. Markaj Renting SA, Fribourg, 079 430 18 13.",
   path: "/faq",
 });
 
@@ -28,13 +28,13 @@ export default function FaqPage() {
       </div>
 
       <Hero
-        title="Questions fréquentes sur nos services de finition"
-        subtitle="Retrouvez les réponses aux questions les plus courantes sur nos devis, délais, zones d'intervention, matériaux et garanties en Suisse romande."
+        title="Questions fréquentes"
+        subtitle="Devis, délais, zones, assurances et finitions. Siège à Fribourg, 079 430 18 13."
       />
 
       <FaqSection
         items={generalFaq}
-        intro="Vous ne trouvez pas la réponse à votre question ? Contactez-nous directement par téléphone ou via le formulaire de contact."
+        intro="Sinon : 079 430 18 13, info@markajrenting.ch, ou le formulaire de contact."
       />
 
       <CtaBanner />

@@ -176,7 +176,7 @@ export default function ZoneDetailPage({ params }: PageProps) {
           <SectionHeading
             subtitle="Services"
             title={`Prestations disponibles ${zone.locative}`}
-            intro="L'ensemble de nos expertises est disponible dans cette zone."
+            intro="Mêmes prestations qu'à Fribourg : plâtrerie, peinture, faux-plafonds, isolation, rénovation, façades, crépi, lissage, Schichtex."
           />
         </AnimateIn>
         <div className="flex flex-wrap gap-3">
@@ -201,7 +201,7 @@ export default function ZoneDetailPage({ params }: PageProps) {
       <Section background="white">
         <SectionHeading
           subtitle="Autres zones"
-          title="Aussi actifs ailleurs en Suisse romande"
+          title="Autres cantons"
         />
         <div className="flex flex-wrap gap-3">
           {otherZones.map((z) => (

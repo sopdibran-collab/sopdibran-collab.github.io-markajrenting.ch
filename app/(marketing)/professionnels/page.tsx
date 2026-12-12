@@ -12,7 +12,7 @@ import { createPageMetadata } from "@/lib/seo/metadata";
 export const metadata = createPageMetadata({
   title: "Second œuvre pour régies et architectes",
   description:
-    "Lots plâtrerie, peinture, faux-plafonds et isolation pour promoteurs, architectes, DT et régies en Suisse romande : normes SIA, finitions Q3/Q4.",
+    "Lots plâtrerie, peinture, faux-plafonds et isolation pour promoteurs, architectes, directions de travaux et régies. Devis par postes, finitions Q3 ou Q4.",
   path: "/professionnels",
 });
 
@@ -20,29 +20,28 @@ const audiences = [
   {
     title: "Promoteurs et investisseurs",
     description:
-      "Un interlocuteur unique pour les lots de second œuvre : plâtrerie, peinture, faux-plafonds, isolation, rénovation et façades. Devis par postes, respect des délais de programme et finitions homogènes sur l’ensemble du bâtiment.",
+      "Devis par postes : plâtrerie, peinture, faux-plafonds, isolation, façades. Le délai suit le planning du chantier.",
   },
   {
     title: "Architectes",
     description:
-      "Exécution fidèle au cahier des charges : niveaux de finition Q3/Q4, détails d’isolation et d’acoustique, coordination avec les autres corps de métier. Photos de process (ossatures, joints, livraison) disponibles pour vos dossiers.",
+      "Niveaux Q3 ou Q4, isolation et acoustique selon le dossier. Coordination avec les autres corps d'état. Photos d'ossatures, de joints et de livraison sur la page Réalisations.",
   },
   {
     title: "Directions de travaux",
-    description:
-      "Présence chantier structurée, chefs d’équipe expérimentés, contrôle qualité avant réception. Communication claire sur avancement, réserves et planning.",
+    description: "Un chef d'équipe sur le chantier. Point sur l'avancement, les réserves et le planning.",
   },
   {
     title: "Régies et gestionnaires",
     description:
-      "Rénovations locatives et parties communes : délais maîtrisés, un seul contact pour plâtrerie–peinture–isolation, interventions planifiées pour limiter la gêne aux occupants.",
+      "Rénovations locatives et parties communes. Plâtrerie, peinture et isolation sur le même devis, planning pour limiter la gêne aux occupants.",
   },
 ];
 
 const capabilities = [
   {
-    title: "Capacité d’équipe",
-    text: "20 collaborateurs basés à Fribourg. Entreprise créée en 2018, interventions en Suisse romande.",
+    title: "Effectif",
+    text: "20 collaborateurs, siège à Fribourg depuis 2018. Chantiers en Suisse romande.",
   },
   {
     title: "Lots couverts",
@@ -50,11 +49,11 @@ const capabilities = [
   },
   {
     title: "Cadre normatif",
-    text: "Finitions selon niveaux SIA (Q1–Q4), isolation selon exigences énergétiques du projet, acoustique en lien avec la SIA 181 lorsque le dossier le prévoit.",
+    text: "Niveaux Q1 à Q4 (norme SIA 242) quand le devis les fixe. Épaisseur d'isolant selon le dossier. Acoustique SIA 181 seulement si le dossier la prévoit : le calcul reste au planificateur.",
   },
   {
     title: "Références",
-    text: "Chantiers tertiaires et résidentiels en romandie (plateaux de bureaux, rénovations, surélévations). Dossier photos sur demande.",
+    text: "Chantiers publiés : plateaux OMS à Genève (2024), circulations tertiaires (2024), rue de Lausanne 119 (2022-2023), Credit Suisse rue du Rhône (2016-2017). Photos sur la page Réalisations.",
   },
 ];
 
@@ -74,23 +73,23 @@ export default function ProfessionnelsPage() {
       </div>
 
       <Hero
-        title="Partenaire de finition pour vos projets en Suisse romande"
-        subtitle="Markaj Renting SA, créée en 2018, compte 20 collaborateurs. Nous travaillons avec promoteurs, investisseurs, architectes et directions de travaux : lots de second œuvre, planning tenu et conformité au cahier des charges."
+        title="Second œuvre pour architectes, régies et entreprises"
+        subtitle="Markaj Renting SA, créée en 2018 à Fribourg, 20 collaborateurs. Lots de plâtrerie, peinture, faux-plafonds, isolation et façades pour promoteurs, architectes, directions de travaux et régies."
       />
 
       <Section background="white">
         <div className="max-w-prose">
           <p className="font-body text-body-lg text-markaj-primary">
-            Les décisions d’achat en construction impliquent plusieurs acteurs. Nous travaillons
-            avec vous sur le langage du projet : délais, lots, normes, capacité et preuves chantier.
+            Envoyez le cahier des charges, les plans ou le planning. L&apos;offre revient par postes,
+            avec le niveau de finition.
           </p>
         </div>
       </Section>
 
       <Section background="surface" texture="paint">
         <SectionHeading
-          subtitle="Interlocuteurs"
-          title="Pour qui travaillons-nous ?"
+          subtitle="Clients"
+          title="Promoteurs, architectes, directions de travaux, régies"
         />
         <div className="grid gap-8 md:grid-cols-2">
           {audiences.map((item) => (
@@ -107,7 +106,7 @@ export default function ProfessionnelsPage() {
       <Section background="white">
         <SectionHeading
           subtitle="Capacité"
-          title="Ce que nous engageons sur un dossier"
+          title="Effectif, lots et chantiers publiés"
         />
         <div className="grid gap-8 md:grid-cols-2">
           {capabilities.map((item) => (
@@ -157,7 +156,7 @@ export default function ProfessionnelsPage() {
 
       <CtaBanner
         title="Demander un dossier ou une offre"
-        description="Transmettez plans, cahier des charges ou planning : nous revenons vers vous avec une offre structurée et, si besoin, une visite de chantier."
+        description="Transmettez plans, cahier des charges ou planning. Réponse sous 5 jours ouvrés. Visite si le chiffrage en a besoin."
       />
     </>
   );

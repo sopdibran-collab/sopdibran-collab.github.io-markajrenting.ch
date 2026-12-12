@@ -19,7 +19,7 @@ export function RealisationsTeaser({ limit = 4 }: RealisationsTeaserProps) {
         <SectionHeading
           subtitle="Réalisations"
           title="Des chantiers concrets en Suisse romande"
-          intro="De l'ossature métallique à la livraison : plateaux de bureaux, circulations tertiaires, rénovation d'immeuble et finitions haut de gamme."
+          intro="OMS Genève, 2024. Circulations tertiaires, 2024. Rue de Lausanne 119, Genève, 2022-2023."
         />
       </AnimateIn>
       <div className="grid gap-8 md:grid-cols-2 md:gap-10">

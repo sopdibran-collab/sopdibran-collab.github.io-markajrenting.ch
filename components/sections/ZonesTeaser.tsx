@@ -11,8 +11,8 @@ export function ZonesTeaser() {
       <AnimateIn>
         <SectionHeading
           subtitle="Zones d'intervention"
-          title="Actifs dans toute la Suisse romande"
-          intro="Nous intervenons dans les sept cantons francophones — pour les particuliers comme pour les professionnels."
+          title="Sept cantons francophones"
+          intro="Fribourg, Vaud, Genève, Neuchâtel, Valais, Jura et Jura bernois. Le siège est à Fribourg."
           className="mb-6 sm:mb-8"
         />
       </AnimateIn>

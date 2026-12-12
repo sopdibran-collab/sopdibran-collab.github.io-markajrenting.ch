@@ -14,8 +14,8 @@ interface CtaBannerProps {
  * Bandeau CTA final — navy plein largeur, bouton devis sable (#DBCFB0).
  */
 export function CtaBanner({
-  title = "Parlons de votre chantier",
-  description = "Nous vous accompagnons de l'idée à la réalisation. Décrivez votre projet : devis gratuit sous 5 jours ouvrés.",
+  title = "Demander un devis",
+  description = "Décrivez les travaux et la commune. Réponse sous 5 jours ouvrés. Le devis est gratuit ; la visite a lieu si le chiffrage en a besoin.",
   primaryHref = "/contact",
 }: CtaBannerProps) {
   const phoneHref = `tel:${siteConfig.contact.phone.replace(/\s/g, "")}`;

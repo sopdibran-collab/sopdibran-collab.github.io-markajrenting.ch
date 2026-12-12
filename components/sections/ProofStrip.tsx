@@ -9,13 +9,13 @@ const proofs = [
     icon: "founded" as const,
   },
   {
-    title: "Normes SIA",
-    detail: "Qualité, sécurité et durabilité",
+    title: "Finitions Q2 à Q4",
+    detail: "Niveau écrit au devis",
     icon: "shield" as const,
   },
   {
-    title: "Basés à Fribourg",
-    detail: "Ancrés en Suisse romande",
+    title: "1700 Fribourg",
+    detail: "Route de Schiffenen 40",
     icon: "pin" as const,
   },
 ];

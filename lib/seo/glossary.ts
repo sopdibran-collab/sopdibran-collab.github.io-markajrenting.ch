@@ -18,7 +18,7 @@ export const serviceGlossary: Record<string, DefinedTerm[]> = {
     {
       name: "Finition Q4",
       description:
-        "Niveau de finition plâtrerie haut de gamme, surface parfaitement lisse, idéale pour peintures satinées et laquées.",
+        "Enduit sur toute la surface, de plus de 1 mm (SIA 242:2012, annexe B). Pour des peintures jusqu'à brillance moyenne. La lumière rasante est atténuée, pas supprimée.",
     },
     {
       name: "Finition Q2",
